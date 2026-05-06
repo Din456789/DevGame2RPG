@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dtaj68pq3pgpy"]
+
+[ext_resource type="Script" uid="uid://tl0x0c2i5rnd" path="res://character_body_2d.gd" id="1_6ba58"]
+[ext_resource type="Texture2D" uid="uid://bc8g5n8c2c5sr" path="res://caballero.png" id="2_lgngo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lgngo"]
+
+[node name="Node2D" type="Node2D" unique_id=428392356]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=672106775]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1939664121]
+script = ExtResource("1_6ba58")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1919342021]
+shape = SubResource("RectangleShape2D_lgngo")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=904934494]
+texture = ExtResource("2_lgngo")

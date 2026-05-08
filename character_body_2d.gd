@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 const SPEED = 80
+var last_direction = "abajo"
 
 func _ready():
 	pass
@@ -22,11 +23,15 @@ func _physics_process(_delta):
 	var anim = get_node("$AnimatedSprite")
 	if direction.y > 0:
 		anim.play("caminar_abajo")
+		last_direction = "abajo"
 	elif direction.y < 0:
 		anim.play("caminar_arriba")
+		last_direction = "arriba"
 	elif direction.x > 0:
 		anim.play("caminar_derecha")
+		last_direction = "derecha"
 	elif direction.x < 0:
 		anim.play("caminar_izquierda")
+		last_direction = "izquierda"
 	else:
-		anim.stop()
+		anim.pause()

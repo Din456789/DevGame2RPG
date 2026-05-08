@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="DevGame2RPG"
-run/main_scene="uid://dtaj68pq3pgpy"
+run/main_scene="uid://b1ughaq8l43i"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*uid://jx8nk77qxtmf"
 
 [display]
 

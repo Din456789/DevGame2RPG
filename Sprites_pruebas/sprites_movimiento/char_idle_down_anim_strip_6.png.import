@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djxyllugsxj8p"
-path="res://.godot/imported/abajo real 1 (3).png-c4aa60485837c05a0b415a8b6899a1b7.ctex"
+uid="uid://tdcgmmjf7elp"
+path="res://.godot/imported/char_idle_down_anim_strip_6.png-618cfbef6b57330c321f8ac09377380f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://animaciones/abajo real 1 (3).png"
-dest_files=["res://.godot/imported/abajo real 1 (3).png-c4aa60485837c05a0b415a8b6899a1b7.ctex"]
+source_file="res://Sprites_pruebas/sprites_movimiento/char_idle_down_anim_strip_6.png"
+dest_files=["res://.godot/imported/char_idle_down_anim_strip_6.png-618cfbef6b57330c321f8ac09377380f.ctex"]
 
 [params]
 

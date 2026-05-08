@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ye534eas164t"
-path="res://.godot/imported/abajo pie  izquierdo (2).png-25d4987763db8f31d23cd824be5c63f1.ctex"
+uid="uid://bavvyo4qakeuv"
+path="res://.godot/imported/char_idle_up_anim_strip_6.png-d88ffb2c89a7d8aa93df7c52d20aebcc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://animaciones/abajo pie  izquierdo (2).png"
-dest_files=["res://.godot/imported/abajo pie  izquierdo (2).png-25d4987763db8f31d23cd824be5c63f1.ctex"]
+source_file="res://Sprites_pruebas/sprites_movimiento/char_idle_up_anim_strip_6.png"
+dest_files=["res://.godot/imported/char_idle_up_anim_strip_6.png-d88ffb2c89a7d8aa93df7c52d20aebcc.ctex"]
 
 [params]
 

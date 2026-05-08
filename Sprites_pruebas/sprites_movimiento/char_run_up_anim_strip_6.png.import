@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds7edbrpio8po"
-path="res://.godot/imported/abajo real 1 (2).png-4140f93857c4ef1124f603cd9feb9e10.ctex"
+uid="uid://s6f0trj4hhtm"
+path="res://.godot/imported/char_run_up_anim_strip_6.png-3a94680c1740f0462e64ceaca437f51c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://animaciones/abajo real 1 (2).png"
-dest_files=["res://.godot/imported/abajo real 1 (2).png-4140f93857c4ef1124f603cd9feb9e10.ctex"]
+source_file="res://Sprites_pruebas/sprites_movimiento/char_run_up_anim_strip_6.png"
+dest_files=["res://.godot/imported/char_run_up_anim_strip_6.png-3a94680c1740f0462e64ceaca437f51c.ctex"]
 
 [params]
 

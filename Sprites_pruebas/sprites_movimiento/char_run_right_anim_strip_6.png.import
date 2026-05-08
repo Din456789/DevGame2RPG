@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7uuca2m8ukl7"
-path="res://.godot/imported/animaciones adelante (5).png-e55687dd332cb458cd429823e64aa7bc.ctex"
+uid="uid://ob0kw62ku5rs"
+path="res://.godot/imported/char_run_right_anim_strip_6.png-2a0cf0ff9dfcdfd0fd5c1062044acbb4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://animaciones hacia adelante/animaciones adelante (5).png"
-dest_files=["res://.godot/imported/animaciones adelante (5).png-e55687dd332cb458cd429823e64aa7bc.ctex"]
+source_file="res://Sprites_pruebas/sprites_movimiento/char_run_right_anim_strip_6.png"
+dest_files=["res://.godot/imported/char_run_right_anim_strip_6.png-2a0cf0ff9dfcdfd0fd5c1062044acbb4.ctex"]
 
 [params]
 

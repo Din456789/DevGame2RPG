@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci2e0w3tne37"
-path="res://.godot/imported/hechicero.png-1ef02f5013ab1fc330433af5940eecb7.ctex"
+uid="uid://ma3aia5yepxb"
+path="res://.godot/imported/char_run_left_anim_strip_6.png-dc7653784ae90472fc13b6a2b4da9213.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://hechicero.png"
-dest_files=["res://.godot/imported/hechicero.png-1ef02f5013ab1fc330433af5940eecb7.ctex"]
+source_file="res://Sprites_pruebas/sprites_movimiento/char_run_left_anim_strip_6.png"
+dest_files=["res://.godot/imported/char_run_left_anim_strip_6.png-dc7653784ae90472fc13b6a2b4da9213.ctex"]
 
 [params]
 

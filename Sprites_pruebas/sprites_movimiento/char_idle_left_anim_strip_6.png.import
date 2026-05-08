@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dptt3ogo5738n"
-path="res://.godot/imported/arquero.png-d817a65a43939a00499d2ffedad1617b.ctex"
+uid="uid://8w4gn3gmbmmp"
+path="res://.godot/imported/char_idle_left_anim_strip_6.png-3fc53f0f4f3eb4e57326c54231344145.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://arquero.png"
-dest_files=["res://.godot/imported/arquero.png-d817a65a43939a00499d2ffedad1617b.ctex"]
+source_file="res://Sprites_pruebas/sprites_movimiento/char_idle_left_anim_strip_6.png"
+dest_files=["res://.godot/imported/char_idle_left_anim_strip_6.png-3fc53f0f4f3eb4e57326c54231344145.ctex"]
 
 [params]
 

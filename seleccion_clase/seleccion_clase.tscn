@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://diaw6sl5jr1ar"]
+
+[ext_resource type="Script" uid="uid://b64u336pqqvwl" path="res://seleccion_clase/seleccion_clase.gd" id="1_0eoj4"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=793277313]
+script = ExtResource("1_0eoj4")
+
+[node name="Control" type="Control" parent="." unique_id=1433034774]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true

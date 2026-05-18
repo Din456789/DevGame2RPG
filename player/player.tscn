@@ -503,7 +503,11 @@ animations = [{
 "speed": 8.0
 }]
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=845690797]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hg6s5"]
+size = Vector2(21.5, 35.25)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=845690797 groups=["player"]]
+scale = Vector2(2, 2)
 script = ExtResource("1_qjkh3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1042838363]
@@ -515,4 +519,10 @@ sprite_frames = SubResource("SpriteFrames_otwa2")
 animation = &"idle_abajo"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=143549063]
-zoom = Vector2(0.5, 0.5)
+
+[node name="HitBox" type="Area2D" parent="." unique_id=894464627]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=918666935]
+position = Vector2(3, 6)
+shape = SubResource("RectangleShape2D_hg6s5")
+debug_color = Color(0.9973075, 0, 0.17853194, 0.41960785)

@@ -1,15 +1,104 @@
 [gd_scene format=3 uid="uid://diaw6sl5jr1ar"]
 
-[ext_resource type="Script" uid="uid://b64u336pqqvwl" path="res://seleccion_clase/seleccion_clase.gd" id="1_0eoj4"]
+[ext_resource type="Script" uid="uid://2o7p6vb2fbjh" path="res://seleccion_clase/seleccion_clase.gd" id="1_0eoj4"]
+[ext_resource type="Texture2D" uid="uid://d38mwn5g6ha76" path="res://assets/assets_decoracion/fondos/fondo_seleccion_clase.jpg" id="2_dd48k"]
+[ext_resource type="Texture2D" uid="uid://oxg0x6ioilve" path="res://assets/assets_decoracion/clases_iconos/selecion_espada.jpg" id="3_iuoe6"]
+[ext_resource type="Texture2D" uid="uid://bqx5hgfcimu70" path="res://assets/assets_decoracion/clases_iconos/selecion_baculo.jpg" id="4_ueq47"]
+[ext_resource type="Texture2D" uid="uid://c4n11fx3bhhir" path="res://assets/assets_decoracion/clases_iconos/selecion_arco.jpg" id="5_dehlt"]
 
-[node name="CanvasLayer" type="CanvasLayer" unique_id=793277313]
+[node name="SeleccionClase" type="Control" unique_id=1669364132]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1090.0
+offset_bottom = 612.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_0eoj4")
 
-[node name="Control" type="Control" parent="." unique_id=1433034774]
-layout_mode = 3
+[node name="textureFondo" type="TextureRect" parent="." unique_id=1828778223]
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-metadata/_edit_use_anchors_ = true
+texture = ExtResource("2_dd48k")
+
+[node name="Label" type="Label" parent="." unique_id=45601359]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 40.0
+offset_right = 833.0
+offset_bottom = 95.0
+theme_override_font_sizes/font_size = 40
+text = "Seleccionar Clase"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=723037864]
+custom_minimum_size = Vector2(800, 350)
+layout_mode = 0
+offset_left = 200.0
+offset_top = 150.0
+offset_right = 1280.0
+offset_bottom = 600.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=116607107]
+custom_minimum_size = Vector2(280, 400)
+layout_mode = 2
+
+[node name="textureCaballero" type="TextureRect" parent="HBoxContainer/VBoxContainer" unique_id=1178928356]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("3_iuoe6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=462835093]
+layout_mode = 2
+text = "Caballero"
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1315262781]
+layout_mode = 2
+text = "Seleccionar"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer" unique_id=30685258]
+custom_minimum_size = Vector2(280, 450)
+layout_mode = 2
+
+[node name="textureMago" type="TextureRect" parent="HBoxContainer/VBoxContainer2" unique_id=87274276]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("4_ueq47")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2" unique_id=18868739]
+layout_mode = 2
+text = "Mago"
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer2" unique_id=1371537009]
+layout_mode = 2
+text = "(PROXIMAMENTE)
+"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="HBoxContainer" unique_id=1282507535]
+custom_minimum_size = Vector2(280, 400)
+layout_mode = 2
+
+[node name="textureArquero" type="TextureRect" parent="HBoxContainer/VBoxContainer3" unique_id=1351291898]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("5_dehlt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer3" unique_id=1584778186]
+layout_mode = 2
+text = "Arquero"
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer3" unique_id=333314249]
+layout_mode = 2
+text = "(PROXIMAMENTE)"
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Button" to="." method="_on_caballero_pressed"]

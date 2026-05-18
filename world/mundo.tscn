@@ -2,9 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://qgxlfyxu21xx" path="res://assets/assets_suelo/Tilemap_color1.png" id="1_m33u3"]
 [ext_resource type="Texture2D" uid="uid://diaosyc48tej7" path="res://assets/assets_suelo/Tilemap_color5.png" id="2_nxwut"]
-[ext_resource type="Texture2D" uid="uid://diehpklnp5okg" path="res://assets/assets_decoracion/Bushe1.png" id="3_h0l4y"]
-[ext_resource type="Texture2D" uid="uid://cqe3i50qv1ilc" path="res://assets/assets_decoracion/Bushe3.png" id="4_lmkqh"]
+[ext_resource type="Texture2D" uid="uid://diehpklnp5okg" path="res://assets/assets_decoracion/arbustos/Bushe1.png" id="3_h0l4y"]
+[ext_resource type="Texture2D" uid="uid://cqe3i50qv1ilc" path="res://assets/assets_decoracion/arbustos/Bushe3.png" id="4_lmkqh"]
 [ext_resource type="PackedScene" uid="uid://bw54melia0h0c" path="res://player/player.tscn" id="5_t86mu"]
+[ext_resource type="PackedScene" uid="uid://84fn1dgr83r7" path="res://enemis/zombie.tscn" id="6_m33u3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m33u3"]
 texture = ExtResource("1_m33u3")
@@ -1756,4 +1757,6 @@ tile_map_data = PackedByteArray("AAD1/wQAAAAKAAIAAAD1/wUAAAAKAAMAAAD1/wYAAAAKAAQ
 tile_set = SubResource("TileSet_6tgyw")
 
 [node name="CharacterBody2D" parent="." unique_id=845690797 instance=ExtResource("5_t86mu")]
-position = Vector2(-2, 15)
+position = Vector2(283, 184)
+
+[node name="Zombie" parent="." unique_id=293104168 instance=ExtResource("6_m33u3")]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqe3i50qv1ilc"
-path="res://.godot/imported/Bushe3.png-05a0efecc6254dcf3be38ec08a397760.ctex"
+uid="uid://d38mwn5g6ha76"
+path="res://.godot/imported/fondo_seleccion_clase.jpg-fc470a7c63b7c1744791fa9f7299154c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/assets_decoracion/Bushe3.png"
-dest_files=["res://.godot/imported/Bushe3.png-05a0efecc6254dcf3be38ec08a397760.ctex"]
+source_file="res://assets/assets_decoracion/fondos/fondo_seleccion_clase.jpg"
+dest_files=["res://.godot/imported/fondo_seleccion_clase.jpg-fc470a7c63b7c1744791fa9f7299154c.ctex"]
 
 [params]
 
